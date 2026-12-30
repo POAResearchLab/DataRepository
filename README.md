@@ -1,4 +1,18 @@
-# DataRepository
+# Data Repository
+
+The Production and Operations Analytics (POA) Research Lab maintains a data repository for publications produced by members of the lab.
+
+From 2019 until 2026, the Open Science Foundation (OSF) hosted the data repository: https://osf.io/z7rd8/overview
+
+Due to the closure of OSF projects in 2026, the data repository was moved to Zenodo: https://zenodo.org/communities/poaresearchlab
+
+The following table shows publications with disseminable data:
+<ul>
+<li>The first column shows the reference and links to it when possible.</li>
+<li>The second column links to a GitHub repository. </li>
+<li>The third column has links to both the URL and DOI of the OSF project/component. These eventually will be redirected to the URL and DOI of the corresponding Zenodo record.</li>
+<li>The fourth column has links to both the URL and DOI of the Zenodo record.</li>
+</ul>
 
 | Reference | Repository | Open Science Foundation | Zenodo |
 | ------------- | ------------- | ------------- | ------------- |
